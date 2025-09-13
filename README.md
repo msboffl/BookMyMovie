@@ -44,7 +44,6 @@ This system includes advanced features like **concurrent seat locking**, **real-
 
 ## 🙌 Stay Connected
 
-- 🔔 **Subscribe on YouTube:** Programming with Amrit
 - 💼 **LinkedIn:** [msb-offl](https://www.linkedin.com/in/msb-offl/)
 - 🧑‍💻 **GitHub:** [msboffl](https://github.com/msboffl)
 
